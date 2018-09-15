@@ -2,5 +2,5 @@
 
 - [Install & Setup](Install-&-Setup)
 - Features
-  - [Helpers](Helpers)
+  - [Helpers](About-Helpers)
 - [Helpers]
