@@ -3,4 +3,4 @@
 - [Install & Setup](Install-&-Setup)
 - Features
   - [Helpers](About-Helpers)
-- [Helpers]
+- [Helpers](Helpers)
