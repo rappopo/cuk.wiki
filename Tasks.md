@@ -2,7 +2,7 @@ These are task schedulers that only run if you have [CUK Task](https://github.co
 
 ## core:clearTmpDir
 
-A built-in [Task Scheduler](https://github.com/rappopo/cuk-task) ([wiki](https://github.com/rappopo/cuk-task/wiki)) that runs periodically to clear your temporary directory from old files.
+A built-in task that runs periodically to clear your temporary directory from old files.
 
 You can change its settings through the config file in `<data-dir>/config/core.json` as described in [Install & setup](Install-&-Setup).
 
