@@ -1,6 +1,6 @@
 |Base|Boot|Coll|Config|Is|Make|
 |--|--|--|--|--|--|
-|[dump](#helpercoredumparg)|[bootDeep](#helpercorebootdeepopts)|collSortBy|configLoad|isSet|makeChoices|
+|[dump](#helpercoredumparg)|[bootDeep](#helpercorebootdeepopts)|[collSortBy](#helpercorecollsortbycollection-array-column)|[configLoad](#helpercoreconfigloaddir-basename)|[isSet](#helpercoreissetvar)|[makeChoices](#helpercoremakechoices-item-separator-formatter)|
 |[merge](#helpercoremergesrc-object)|[bootFlat](#helpercorebootflatopts)||configExtend|isPromise|makeError|
 |[pkg](#helpercorepkgid)|[bootDeepAsync](#helpercorebootdeepasyncopts)|||isAsyncFunc|makeHash|
 |[pkgs](#helpercorepkgsfilter)|[bootFlatAsync](#helpercorebootflatasyncopts)||||makeId|
@@ -80,9 +80,9 @@ Array of matched packages or empty if none is found.
 
 ## helper('core:isAsyncFunc')(func)
 
-## helper('core:isPromise')(item)
+## helper('core:isPromise')(var)
 
-## helper('core:isSet')(item)
+## helper('core:isSet')(var)
 
 ## helper('core:makeChoices')(item[, separator[, formatter]])
 
