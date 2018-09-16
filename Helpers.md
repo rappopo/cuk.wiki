@@ -1,12 +1,68 @@
+|Base|Boot|Coll|Config|Is|Make|
+|--|--|--|--|--|--|
+|[dump](#helpercoredumparg)|bootDeep|collSortBy|configLoad|isSet|makeChoices|
+|[merge](#helpercoremerge)|bootFlat||configExtend|isPromise|makeError|
+|[pkg](#helpercorepkg)|bootDeepAsync|||isAsyncFunc|makeHash|
+|[pkgs](#helpercorepkgs)|bootFlatAsync||||makeId|
+||||||makeOptions|
+||||||makePkgId|
+||||||makeRelDir|
+
+|Object|Parse|Pkg|
+|--|--|--|
+|objectDelProp|parseUnitOfTime|pkgByDir|
+|objectPickBy||pkgByName|
+|||pkgInstallDir|
+|||pkgTokenSplit|
+
 ## helper('core:dump')(...arg)
 
-## helper('core:merge')(src, doc)
+console.log version for deep object. Usefull for debugging.
+
+### Arguments
+
+- `arg`: one or more object to inspect. *Required*
+
+### Returns
+
+None. Instead, it shows object tree on your console
+
+## helper('core:merge')(src, object)
+
+Deep clone `src` object and merge with `object`
+
+#### Arguments
+
+- `src`: source object to merge to. *Required*
+- `object`: object to merge with. *Required*
+
+#### Returns
+
+Returns merged object
 
 ## helper('core:pkg')(id)
 
+Find matched package by its id.
+
+#### Arguments
+
+- `id`: package ID. *Required*
+
+#### Returns
+
+Returns matched package or throws Error
+
 ## helper('core:pkgs')([filter])
 
-## helper('core:trace')(text, ...arg)
+Find all packages with matched `filter`. If `filter` is empty, returns all installed packages.
+
+#### Arguments
+
+- `filter`: Lodash filter. *Optional*
+
+#### Returns
+
+Array of matched packages or empty if none is found.
 
 ## helper('core:bootDeep')(opts)
 
@@ -22,7 +78,7 @@
 
 ## helper('core:configLoad')(dir[, basename])
 
-## helper('core:isAsyncFunction')(func)
+## helper('core:isAsyncFunc')(func)
 
 ## helper('core:isPromise')(item)
 
