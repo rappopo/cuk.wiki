@@ -1,6 +1,6 @@
 |Base|Boot|Coll|Config|Is|Make|
 |--|--|--|--|--|--|
-|[dump](#helpercoredumparg)|[bootDeep](#helpercorebootdeepopts)|[collSortBy](#helpercorecollsortbycollection-array-column)|[configLoad](#helpercoreconfigloaddir-basename)|[isSet](#helpercoreissetvar)|[makeChoices](#helpercoremakechoices-item-separator-formatter)|
+|[dump](#helpercoredumparg)|[bootDeep](#helpercorebootdeepopts)|[collSortBy](#helpercorecollsortbycollection-array-column)|[configLoad](#helpercoreconfigloaddir-basename)|[isSet](#helpercoreissetvar)|[makeChoices](#helpercoremakechoicesitem-separator-formatter)|
 |[merge](#helpercoremergesrc-object)|[bootFlat](#helpercorebootflatopts)||configExtend|isPromise|makeError|
 |[pkg](#helpercorepkgid)|[bootDeepAsync](#helpercorebootdeepasyncopts)|||isAsyncFunc|makeHash|
 |[pkgs](#helpercorepkgsfilter)|[bootFlatAsync](#helpercorebootflatasyncopts)||||makeId|
