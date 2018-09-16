@@ -1,12 +1,12 @@
 |Base|Boot|Coll|Config|Is|Make|
 |--|--|--|--|--|--|
 |[dump](#helpercoredumparg)|[bootDeep](#helpercorebootdeepopts)|[collSortBy](#helpercorecollsortbycollection-array-column)|[configLoad](#helpercoreconfigloaddir-basename)|[isSet](#helpercoreissetvar)|[makeChoices](#helpercoremakechoicesitem-separator-formatter)|
-|[merge](#helpercoremergesrc-object)|[bootFlat](#helpercorebootflatopts)||configExtend|isPromise|makeError|
-|[pkg](#helpercorepkgid)|[bootDeepAsync](#helpercorebootdeepasyncopts)|||isAsyncFunc|makeHash|
-|[pkgs](#helpercorepkgsfilter)|[bootFlatAsync](#helpercorebootflatasyncopts)||||makeId|
-||||||makeOptions|
-||||||makePkgId|
-||||||makeRelDir|
+|[merge](#helpercoremergesrc-object)|[bootFlat](#helpercorebootflatopts)||[configExtend](#helpercoreconfigextendsrc-dest-basename-suffix)|[isPromise](#helpercoreispromisevar)|[makeError](#helpercoreobject)|
+|[pkg](#helpercorepkgid)|[bootDeepAsync](#helpercorebootdeepasyncopts)|||[isAsyncFunc](#helpercoreisasyncfuncfunc)|[makeHash](#helpercoremakehashdata-algorithm-encoding)|
+|[pkgs](#helpercorepkgsfilter)|[bootFlatAsync](#helpercorebootflatasyncopts)||||[makeId](#helpercoremakeidalphabet-length)|
+||||||[makeOptions](#helpercoremakeoptionspkgid-path-opts)|
+||||||[makePkgId](#helpercoremakepkgiddir)|
+||||||[makeRelDir](#helpercoremakereldirdir-appdir-replacer)|
 
 |Object|Parse|Pkg|
 |--|--|--|
