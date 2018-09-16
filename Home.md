@@ -1,6 +1,7 @@
 ## Table of Contents
 
 - [Install & Setup](Install-&-Setup)
+- [Guides](Guides)
 - [Features](Features)
   - [Exposed Libraries](Exposed-Libraries)
   - [Packages](Packages)
