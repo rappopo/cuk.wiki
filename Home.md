@@ -5,7 +5,7 @@
   - [Packages](Packages)
   - [Boot Process](Boot-Process)
   - [Hooks](Hooks)
-  - [Helpers](About-Helpers)
+  - [About Helpers](About-Helpers)
 - [CUKS](Packages#cuks)
   - [Helpers](Helpers)
   - [Static Resources](Statics)
