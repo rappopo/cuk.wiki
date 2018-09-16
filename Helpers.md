@@ -1,7 +1,7 @@
 |Base|Boot|Coll|Config|Is|Make|
 |--|--|--|--|--|--|
 |[dump](#helpercoredumparg)|[bootDeep](#helpercorebootdeepopts)|[collSortBy](#helpercorecollsortbycollection-array-column)|[configLoad](#helpercoreconfigloaddir-basename)|[isSet](#helpercoreissetvar)|[makeChoices](#helpercoremakechoicesitem-separator-formatter)|
-|[merge](#helpercoremergesrc-object)|[bootFlat](#helpercorebootflatopts)||[configExtend](#helpercoreconfigextendsrc-dest-basename-suffix)|[isPromise](#helpercoreispromisevar)|[makeError](#helpercoreobject)|
+|[merge](#helpercoremergesrc-object)|[bootFlat](#helpercorebootflatopts)||[configExtend](#helpercoreconfigextendsrc-dest-basename-suffix)|[isPromise](#helpercoreispromisevar)|[makeError](#helpercoremakeerrorobject)|
 |[pkg](#helpercorepkgid)|[bootDeepAsync](#helpercorebootdeepasyncopts)|||[isAsyncFunc](#helpercoreisasyncfuncfunc)|[makeHash](#helpercoremakehashdata-algorithm-encoding)|
 |[pkgs](#helpercorepkgsfilter)|[bootFlatAsync](#helpercorebootflatasyncopts)||||[makeId](#helpercoremakeidalphabet-length)|
 ||||||[makeOptions](#helpercoremakeoptionspkgid-path-opts)|
