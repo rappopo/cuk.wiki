@@ -116,6 +116,15 @@ Parse unit of time. Supported suffix: `y`, `M`, `w`, `d`, `h`, `m`, `s`, `ms`, `
 
 Depends on arguments above, it could be numeric seconds, Moment's duration, or (default) numeric milliseconds. It throws Error if it fails to parse or something bad happened.
 
+#### Usage Example
+
+```js
+...
+const { helper } = cuk.pkg.core.lib
+const ms = helper('core:parseUnitOfTime')('24h') // or `24 h` or `24 hour` or `24 hours`
+...
+```
+
 ## helper('core:pkgByDir')(dir)
 
 ## helper('core:pkgByName')(name)
