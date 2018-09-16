@@ -2,6 +2,7 @@
 
 - [Install & Setup](Install-&-Setup)
 - [Features](Features)
+  - [Exposed Libraries](Exposed-Libraries)
   - [Packages](Packages)
   - [Boot Process](Boot-Process)
   - [Hooks](Hooks)
