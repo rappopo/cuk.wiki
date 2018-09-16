@@ -16,6 +16,8 @@
 
 ### Middleware
 
+### Session
+
 ### Security
 
 ## Static Resources
@@ -27,6 +29,8 @@
 ## Routes
 
 ## View Engine
+
+### Skinning
 
 ## Database
 
