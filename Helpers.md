@@ -10,10 +10,10 @@
 
 |Object|Parse|Pkg|
 |--|--|--|
-|objectDelProp|parseUnitOfTime|pkgByDir|
-|objectPickBy||pkgByName|
-|||pkgInstallDir|
-|||pkgTokenSplit|
+|[objectDelProp](#helpercoreobjectdelpropobject-props)|[parseUnitOfTime](#helpercoreparseunitoftimeunit-assecond-asduration)|[pkgByDir](#helpercorepkgbydirdir)|
+|[objectPickBy](#helpercoreobjectpickbyobject-byobject-key)||[pkgByName](#helpercorepkgbynamename)|
+|||[pkgInstallDir](#helpercorepkginstalldirname-cwd)|
+|||[pkgTokenSplit](#helpercorepkgtokensplitname-pattern)|
 
 ## helper('core:dump')(...arg)
 
