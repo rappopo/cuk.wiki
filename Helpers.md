@@ -1,9 +1,9 @@
 |Base|Boot|Coll|Config|Is|Make|
 |--|--|--|--|--|--|
 |[dump](#helpercoredumparg)|bootDeep|collSortBy|configLoad|isSet|makeChoices|
-|[merge](#helpercoremerge)|bootFlat||configExtend|isPromise|makeError|
-|[pkg](#helpercorepkg)|bootDeepAsync|||isAsyncFunc|makeHash|
-|[pkgs](#helpercorepkgs)|bootFlatAsync||||makeId|
+|[merge](#helpercoremergesrcobject)|bootFlat||configExtend|isPromise|makeError|
+|[pkg](#helpercorepkgid)|bootDeepAsync|||isAsyncFunc|makeHash|
+|[pkgs](#helpercorepkgsfilter)|bootFlatAsync||||makeId|
 ||||||makeOptions|
 ||||||makePkgId|
 ||||||makeRelDir|
