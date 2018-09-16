@@ -104,6 +104,18 @@ Array of matched packages or empty if none is found.
 
 ## helper('core:parseUnitOfTime')(unit[, asSecond[, asDuration]])
 
+Parse unit of time. Supported suffix: `y`, `M`, `w`, `d`, `h`, `m`, `s`, `ms`, `q`, `years`, `months`, `weeks`, `days`, `hours`, `minutes`, `seconds`, `milliseconds`, `quarters`, `year`, `month`, `week`, `day`, `hour`, `minute`, `second`, `millisecond`, `quarter`.
+
+#### Arguments
+
+- `unit`: number or string with unit of time. *Required, mixed*
+- `asSecond`: if it `true`, returns as seconds instead of milliseconds. *Optional*, defaults to `false`
+- `asDuration`: if it `true`, returns as [Moment duration](https://momentjs.com/docs/#/durations/) instead. *Optional*, defaults to `false`
+
+#### Returns
+
+Depends on arguments above, it could be numeric seconds, Moment's duration, or (default) numeric milliseconds. It throws Error if it fails to parse or something bad happened.
+
 ## helper('core:pkgByDir')(dir)
 
 ## helper('core:pkgByName')(name)
