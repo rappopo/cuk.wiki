@@ -1,1 +1,4 @@
-One of CUK's main goals is to have a complete modularity.
+One of CUK's main goals is to have a complete modularity. One big app should be built piece by piece with modules designed for one specific job. Those modules need to also be reusable, meaning the same module can be used to form another one big app without modification. If one needs some adjustments, it could be achieved through an easy to maintain configuration file.
+
+It just like Lego bricks system: put many small bricks to form a thing. And that's what CUK wants to achieve. If you want to make a web app, then you need [CUK HTTP](https://github.com/rappopo/cuk). If you want to serve static files, you add [CUK Static](https://github.com/rappopo/cuk-static). Need database connectivity? Put [CUK Model](https://github.com/rappopo/cuk-model) in it. And [CUK Route](https://github.com/rappopo/cuk-route) so you can build web route easily. And [CUK Log](https://github.com/rappopo/cuk-log) so you know who's visiting your site. And.. and... and by now You've certainly got the picture, don't you?
+
