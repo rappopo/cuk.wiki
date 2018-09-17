@@ -22,9 +22,11 @@ So to create a CUK application, you need to:
 
 After a while, boot process completed and your console shows a giant :fist: symbol, meaning that your application is ready.
 
-At boot, CUK automatically creates two directories underneath `app-dir` if not exist yet:
+At boot, CUK automatically creates two directories underneath `app-dir` if they don't exist yet:
 - `cuks` directory where you're going to put your own files to be booted automatically
 - `data` directory which serves as data directory (see below)
+
+Your project directories now looks like these:
 
 ```
 /
