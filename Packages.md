@@ -53,4 +53,10 @@ helper('dev:funcOne')(...)   => defined by `dev` package
 
 ## Cuks Folder
 
-`cuks` folder plays a big role in a CUK application.
+`cuks` folder plays a big role in a CUK application. Located in root dir of any CUK package, it is the place where all service files reside and participate on service boot.
+
+There is also one particular `cuks` folder that behave differently. That is `cuks` folder located in `data-dir`. Its purpose isn't to participate on service boot, rather to make your `data-dir` to look more organized. If a package needs to store resources on `data-dir`, that is the place to do so.
+
+For example, you start to develop a html-to-pdf package. Your package crawls for web contents, convert it as pdf document, now where should you store the end result? Thats where `cuks` in `data-dir` plays its role. You need to put it in: `<data-dir>/cuks/<your-pkgId>`.
+
+
