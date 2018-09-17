@@ -1,7 +1,7 @@
 ## Table of Contents
 
-- [Install & Setup](Install-&-Setup)
-- [Guides](Guides)
+- [Getting Started](Getting-Started)
+- Guides
   - [Application Structure](Application-Structure)
   - [Packages](Packages)
   - [HTTP Server](HTTP-Server)
