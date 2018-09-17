@@ -20,7 +20,7 @@ So to create a CUK application, you need to:
   ```
 - `$ node index.js` or `$ npm start` to start CUK
 
-After a while, boot process completed and your application is ready to serve.
+After a while, boot process completed and your console shows a giant :fist: symbol, meaning that your application is ready.
 
 At boot, CUK automatically creates two directories underneath `app-dir` if not exist yet:
 - `cuks` directory where you're going to put your own files to be booted automatically
