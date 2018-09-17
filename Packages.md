@@ -2,3 +2,22 @@ One of CUK's main goals is to have a complete modularity. One big app should be 
 
 It just like Lego bricks system: put many small bricks to form a thing. And that's what CUK wants to achieve. If you want to make a web app, then you need [CUK HTTP](https://github.com/rappopo/cuk). If you want to serve static files, you add [CUK Static](https://github.com/rappopo/cuk-static). Need database connectivity? Put [CUK Model](https://github.com/rappopo/cuk-model) in it. And [CUK Route](https://github.com/rappopo/cuk-route) so you can build web route easily. And [CUK Log](https://github.com/rappopo/cuk-log) so you know who's visiting your site. And.. and... and by now You've certainly got the picture, don't you?
 
+## CUK Package
+
+CUK package is basically a normal npm package. To be considered as a valid CUK package, it must obey:
+
+- package name must consist one of the following name pattern:
+  - `@rappopo/cuk-*` for packages released by me
+  - `rcuk-*`, `*-rcuk-*`, `rappopo-cuk-*` or `*-rappopo-cuk-*` for packages made by community members
+- it needs to have `index.js` in package root and contain at least the following snippets:
+  ```js
+  'use strict'
+  module.exports = function (cuk) {
+    return Promise.resolve({
+      id: '<pkgId>'
+    })
+  }
+  ```
+
+More on this: [Package Development](Package-Development)
+
