@@ -1,6 +1,6 @@
 A CUK application needs to obey certain rules to allow boot process to run properly. This include a good understanding of where you should put your files.
 
-### Project Directory
+## Project Directory
 
 Project directory, or application folder, or `app-dir` is the directory to hold all your application files. It is the directory where you put `package.json`. It is the root. 
 
@@ -42,7 +42,7 @@ At boot, CUK automatically creates two directories underneath `app-dir` if not e
         /package.json
 ```
 
-### Data Directory
+## Data Directory
 
 Data directory or `data-dir` is a special folder to hold all your configuration files, upload folder, temporary files and many more. By default it is created automatically at start and is named `data`. Inside `data-dir` there are three subfolders automatically created: 
 
