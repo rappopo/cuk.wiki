@@ -26,6 +26,22 @@ At boot, CUK automatically creates two directories underneath `app-dir` if not e
 - `cuks` directory where you're going to put your own files to be booted automatically
 - `data` directory which serves as data directory (see below)
 
+```
+/
+  /home
+    /user
+      /myapp
+        /cuks
+        /data
+          /config
+          /cuks
+          /tmp
+        /node_modules
+           /...
+        /index.js
+        /package.json
+```
+
 ### Data Directory
 
 Data directory or `data-dir` is a special folder to hold all your configuration files, upload folder, temporary files and many more. By default it is created automatically at start and is named `data`. Inside `data-dir` there are three subfolders automatically created: 
@@ -46,13 +62,15 @@ In this case, CUK can be configured to run this way:
     /user
       /myapp
         /cuks
-        /package.json
+        /node_modules
+           /...
         /index.js
+        /package.json
 /data
   /myapp
     /config
-    /tmp
     /cuks
+    /tmp
 ```
 
 All you have to do is just put `DDIR` flag to `data-dir` above:
