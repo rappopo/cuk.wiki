@@ -17,7 +17,7 @@
   - [More](More)
 - [Features](Features)
   - [Exposed Libraries](Exposed-Libraries)
-  - [Packages](Packages)
+  - [Modularity](Modularity)
   - [Boot Process](Boot-Process)
   - [Hooks](Hooks)
   - [About Helpers](About-Helpers)
