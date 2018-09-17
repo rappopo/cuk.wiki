@@ -46,15 +46,15 @@ Your project directories now looks like these:
 
 ## Data Directory
 
-Data directory or `data-dir` is a special folder to hold all your configuration files, upload folder, temporary files and many more. By default it is created automatically at start and is named `data`. Inside `data-dir` there are three subfolders automatically created: 
+Data directory or `data-dir` is a special folder to hold all your configuration files, upload folder, temporary files and many more. By default it'll be created automatically at start and is named `data` underneath your `app-dir`. Inside `data-dir` there are three subfolders automatically created: 
 
 - `config` where all configuration files live
 - `tmp` where all temporary files should be saved
-- `cuks` where CUK packages save their own data (not to be confused: the same name, but this time is for data)
+- `cuks` where CUK packages save their own data (don't confuse: the same name, but this time is for data)
 
-But sometimes you want to have a `data-dir` that live outside the `app-dir`.
+But sometimes you want to have a `data-dir` that lives outside the `app-dir`.
 
-I work alot with Raspberry Pi in read-only filesystem. In this situation, I usually create two seperate partitions: root fs, which is read-only; and another a read/write partition for data write.
+I work alot with Raspberry Pi in read-only filesystem lately. On this situation, I usually create two seperate partitions: root fs, which is read-only; and another one is a read/write partition for data.
 
 In this case, CUK can be configured to run this way:
 
@@ -81,4 +81,4 @@ All you have to do is just put `DDIR` flag to `data-dir` above:
 $ DDIR=/data/myapp node index.js
 ```
 
-CUK is no longer use default directory, instead it uses the new one above. You can safely delete the default `data` directory in `app-dir` to avoid confusion.
+CUK will no longer use the default `data-dir`, instead it'll use the new one above. You can safely delete the default `data` directory under `app-dir` to avoid confusion.
