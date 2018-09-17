@@ -39,11 +39,11 @@ At boot, CUK'll go through all installed packages and look for those `boot.js` f
 
 The codes usually serve as foundations to create one or more services. The service files itself aren't part of the boot file itself. It has to be put in `cuks` folder ([see below](#cuksfolder)) followed by `<pkgId>` that owns this service. This service then starts to crawl looking for matched service files inside all `cuks` folder in ALL installed packages AND your app. 
 
-## <pkgId>:<name> pattern
+## `<pkgId>:<name>` pattern
 
-To distinguish what service file belongs to which packages, all functions/resources created by services files are named using `<pkgId>:<name>` pattern format. This name pattern is so important in CUK and appear everywhere so I suggest you start to get used to it.
+To distinguish what service file belongs to which package, all functions/resources created by services files are named using `<pkgId>:<name>` pattern format. This name pattern is so important in CUK and appear everywhere so I suggest you start to get used to it.
 
-Case Study: CUK Core defines a service called `helper`. At boot, CUK will looks for helper's service files in all `cuks/core/helper` folders and creates a long list of all helpers. You then can call a particular helper with name patterns below to get its services:
+Example: CUK Core defines a service called `helper`. At boot, CUK will looks for helper's service files in all `cuks/core/helper` folders and creates a long list of all helpers. You then can call a particular helper with name patterns below to get its services:
 
 ```
 helper('core:funcOne')(...)  => defined by `core` package, with service file named `func_one.js`
