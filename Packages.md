@@ -16,7 +16,6 @@ CUK package is just a normal npm package. To be considered as a valid CUK packag
   - `@rappopo/cuk-*` for packages released by me
   - `rcuk-*`, `*-rcuk-*`, `rappopo-cuk-*` or `*-rappopo-cuk-*` for packages made by community members
 - everything in CUK shares a common practice. Codes are wrapped in a function with `cuk` parameter as its arguments. `cuk` itself is THE mother of all evils :imp: :scream: 
-
 - it needs to have `index.js` in package root and contain at least the following snippets:
   ```js
   'use strict'
@@ -26,13 +25,31 @@ CUK package is just a normal npm package. To be considered as a valid CUK packag
     })
   }
   ```
+- CUK see your application itself is ALSO a package with `pkgId` equals `app`. It'll also treated the same as any other packages
 
 More on this: [Package Development](Package-Development)
 
-A package basically serve two purposes: to provide a new service (e.g: servicing HTTP middleware), and/or to participate in an existing service (e.g: adding more HTTP middleware).
+A package basically serves two purposes: to provide a new service (e.g: servicing HTTP middleware), and/or to participate in an existing service (e.g: adding more HTTP middleware). Let's go in details:
 
-Before I go to the details, you need to know one thing first:
+## Boot File
 
-## CUK Loader
+Every CUK package that provide a service needs a boot file. That is the `boot.js` file, located in the root directory of package. 
 
-How could CUK knows that a package provide or participate in a service? 
+At boot, CUK'll go through all installed packages and look for those `boot.js` files. If found, its codes will get executed. 
+
+The codes usually serve as foundations to create one or more services. The service files itself aren't part of the boot file itself. It has to be put in `cuks` folder ([see below](#cuksfolder)) followed by `<pkgId>` that owns this service. This service then starts to crawl looking for matched service files inside all `cuks` folder in ALL installed packages AND your app. 
+
+## <pkgId>:<name> pattern
+
+To distinguish what service file belongs to which packages, all functions/resources created by services files are named using `<pkgId>:<name>` pattern format. This name pattern is so important in CUK and appear everywhere so I suggest you start to get used to it.
+
+Case Study: CUK Core defines a service called `helper`. At boot, CUK will looks for helper's service files in all `cuks/core/helper` folders and creates a long list of all helpers. You then can call a particular helper with name patterns below to get its services:
+
+```
+helper('core:funcOne')(...)  => defined by `core` package, with service file named `func_one.js`
+helper('dev:funcOne')(...)   => defined by `dev` package
+...
+```
+
+## Cuks Folder
+
