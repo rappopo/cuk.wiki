@@ -24,15 +24,52 @@ So to create a CUK application, you need to:
 
 After a while, boot process completed and your application is ready to serve.
 
+At boot, CUK automatically creates two directories underneath `app-dir` if not exist yet:
+- `cuks` directory where you're going to put your own files to be booted automatically
+- `data` directory which serves as data directory (see below)
+
 ### Data Directory
 
+Data directory or `data-dir` is a special folder to hold all your configuration files, upload folder, temporary files and many more. By default it is created automatically at start and is named `data`. Inside `data-dir` there are three subfolders automatically created: 
 
+- `config` where all configuration files live
+- `tmp` where all temporary files should be saved
+- `cuks` where CUK packages save their own data (not to be confused: the same name, but this time is for data)
+
+But sometimes you want to have a `data-dir` that live outside the `app-dir`.
+
+I work alot with Raspberry Pi in read-only filesystem. In this situation, I usually create two seperate partitions: root fs, which is read-only; and another a read/write partition for data write.
+
+In this case, CUK can be configured to run this way:
+
+```
+/
+  /home
+    /user
+      /myapp
+        /cuks
+        /package.json
+        /index.js
+/data
+  /myapp
+    /config
+    /tmp
+    /cuks
+```
+
+All you have to do is just put `DDIR` flag to `data-dir` above:
+
+```
+$ DDIR=/data/myapp node index.js
+```
+
+CUK no longer use default directory, instead it'll use the new one above. You can safely delete the default `data-dir` to avoid confusion.
 
 ## Packages
 
-### Boot Process
-
 ### CUKS Loaders
+
+### Boot Process
 
 ## HTTP Server
 
