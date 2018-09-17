@@ -37,7 +37,7 @@ Every CUK package that provide a service needs a boot file. That is the `boot.js
 
 At boot, CUK'll go through all installed packages and look for those `boot.js` files. If found, its codes will get executed. 
 
-The codes usually serve as foundations to create one or more services. The service files itself aren't part of the boot file itself. It has to be put in `cuks` folder ([see below](#cuksfolder)) followed by `<pkgId>` that owns this service. This service then starts to crawl looking for matched service files inside all `cuks` folder in ALL installed packages AND your app. 
+The codes usually serve as foundations to create one or more services. The service files itself aren't part of the boot file itself. It has to be put in `cuks` folder ([see below](#cuks-folder)) followed by `<pkgId>` that owns this service. This service then starts to crawl looking for matched service files inside all `cuks` folder in ALL installed packages AND your app. 
 
 ## `<pkgId>:<name>` pattern
 
@@ -53,3 +53,4 @@ helper('dev:funcOne')(...)   => defined by `dev` package
 
 ## Cuks Folder
 
+`cuks` folder plays a big role in a CUK application.
