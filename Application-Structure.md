@@ -1,5 +1,3 @@
-## Application Structure
-
 A CUK application needs to obey certain rules to allow boot process to run properly. This include a good understanding of where you should put your files.
 
 ### Project Directory
@@ -63,58 +61,4 @@ All you have to do is just put `DDIR` flag to `data-dir` above:
 $ DDIR=/data/myapp node index.js
 ```
 
-CUK no longer use default directory, instead it'll use the new one above. You can safely delete the default `data-dir` to avoid confusion.
-
-## Packages
-
-### CUKS Loaders
-
-### Boot Process
-
-## HTTP Server
-
-### KoaJS
-
-### Middleware
-
-### Session
-
-### Security
-
-## Static Resources
-
-### Public Folder
-
-### Static Resources
-
-## Routes
-
-## View Engine
-
-### Skinning
-
-## Database
-
-### Connection
-
-### Schema
-
-### Fixture
-
-### Hooks
-
-## User Authentication
-
-### Role & Permission
-
-## REST Api
-
-## Internationalization
-
-## Logging
-
-### Access Log
-
-## Task Scheduler
-
-## More
+CUK is no longer use default directory, instead it uses the new one above. You can safely delete the default `data` directory in `app-dir` to avoid confusion.
