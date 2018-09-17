@@ -1,4 +1,4 @@
-TL;DR:
+TL;DR
 
 - `$ mkdir <app-dir>` create new directory as application directory
 - `$ cd <app-dir>` goto your app dir
