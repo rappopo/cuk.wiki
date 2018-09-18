@@ -39,8 +39,83 @@ In short:
 
 Route file itself can exist in many form:
 
-- [Raw body content](https://github.com/rappopo/cuk-route/wiki/Route-File#raw-body-content): The most basic one. Returned string will be assigned as `ctx.body` sent to the browser
-- [View content](https://github.com/rappopo/cuk-route/wiki/Route-File#raw-body-content): Returned string is a CUK View template name and its content is rendered by view engine before sent to the browser
-
+- [Raw body content](https://github.com/rappopo/cuk-route/wiki/Route-File#raw-body-content) - the most basic one. Returned string will be assigned as `ctx.body` sent to the browser
+  ```js
+  module.exports = function (cuk) {
+    ...
+    return '<p>Your content here...</p>'
+  }
+  ```
+- [View content](https://github.com/rappopo/cuk-route/wiki/Route-File#raw-body-content) - returned string is a CUK View template name and its content is rendered by view engine before sent to the browser
+  ```js
+  module.exports = function (cuk) {
+    ...
+    return 'app:/my/view'
+  }
+  ```
+- [Simple object](https://github.com/rappopo/cuk-route/wiki/Route-File#simple-object) - returns an object like the following example (*recommended way*):
+  ```js
+  module.exports = function (cuk) {
+    ...
+    return {
+      method: 'GET',
+      middleware: 'app:routeMiddleware',
+      path: '/my/custom/route/path',
+      handler: async (ctx, next) => {
+        ...
+        ctx.render('app:/my/view')
+      }
+    }
+  }
+  ```
+- [Array of simple objects](https://github.com/rappopo/cuk-route/wiki/Route-File#array-of-simple-objects) - returns an array of many route objects:
+  ```js
+  module.exports = function (cuk) {
+    ...
+    return [{
+      method: 'GET',
+      middleware: 'app:routeMiddleware',
+      path: '/my/custom/route/path',
+      handler: async (ctx, next) => {
+        ...
+        ctx.render('app:/my/view')
+      }
+    }, {
+      ...
+    }]
+  }
+  ```
+- [Route object](https://github.com/rappopo/cuk-route/wiki/Route-File#route-object) - pretty much the same as above except it contains a global options for routes:
+  ```js
+  module.exports = function(cuk) {
+    ...
+    return {
+      middleware: 'app:globalMiddleware',
+      param: {
+        globalParam: (globalParam, ctx, next) => {
+          ...
+          return next()
+        }, ...
+      },
+      route: [
+        {
+          method: 'GET',
+          middleware: 'app:routeMiddleware',
+          path: '/my/custom/route/path',
+          param: {
+            routeParam: (routeParam, ctx, next) => {
+              ...
+              return next()
+            }
+          },
+          handler: async (ctx, next) => {
+            ...
+            ctx.render('app:/my/view')
+          }
+        }, ...
+      ]
+    }
+  }
+  ```
 
 
