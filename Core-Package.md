@@ -6,20 +6,9 @@ A function named `helper`, (hence the name), specifically build to manage those 
 
 All helpers are named after [`<pkgId>:<name>`](Packages#pkgidname-pattern) pattern format.
 
-Here is an example on how to call a helper:
+### And how to make one?
 
-```js
-module.exports = function (cuk) {
-  const { helper } = cuk.pkg.core.lib
-  const packages = helper('core:pkgs')()
-  console.log(packages) // will output all installed packages
-  ...
-}
-```
-
-## And how to make one?
-
-Helpers always reside on `<app-dir>/cuks/core/helper`. So please do these steps below to create a helper:
+Helpers need to be put in `<app-dir>/cuks/core/helper`. So please do these steps below to create a helper:
 
 - Goto your application directory
 - `$ mkdir -p cuks/core/helper`
@@ -45,6 +34,20 @@ If you intend to create many helpers, it is advisable to groups those inside fol
     /fn2.js         => app:firstDeepFn2
 /second
   /more.js          => app:secondMore
+```
+
+### How to call those helpers?
+
+Anywhere in your app, do like this:
+
+```js
+module.exports = function (cuk) {
+  const { helper } = cuk.pkg.core.lib
+  ...
+  const packages = helper('core:pkgs')()                         // calling existing helper from 'core' package
+  const fn = helper('app:myFirstHelper')('James Bond', '007')    // calling yourself created helper
+  ...
+}
 ```
 
 
