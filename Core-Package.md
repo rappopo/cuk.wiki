@@ -26,6 +26,8 @@ module.exports = function (cuk) {
 
 ## Boot Process
 
+## Hooks
+
 ## Service Helpers
 
 A helper is a service function designed to be easily called throughout packages and application. When CUK boots, it'll look for [`cuks/core/helper`](Packages#cuks-folder) folders on all packages (INCLUDING the one in `<app-dir>`) and put those functions it found on CUK object tree.
@@ -34,7 +36,7 @@ A function named `helper`, (hence the name), specifically build to manage those 
 
 All helpers are named after [`<pkgId>:<name>`](Packages#pkgidname-pattern) pattern format.
 
-### And how to make one?
+### How to make one?
 
 Helpers need to be put in `<app-dir>/cuks/core/helper`. So please do these steps below to create a helper:
 
@@ -64,7 +66,7 @@ If you intend to create many helpers, it is advisable to groups those inside fol
   /more.js          => app:secondMore
 ```
 
-### How to call those helpers?
+### And how to call those helpers?
 
 Anywhere in your app, do like this:
 
