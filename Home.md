@@ -13,7 +13,7 @@
   - [User & Role](User-&-Role)
   - [REST Api](REST-Api)
   - [I18N](I18N)
-  - [Loggin](Logging)
+  - [Logging](Logging)
   - [Task Scheduler](Task-Scheduler)
   - [More](More)
 - Cuks Services ([about](Packages#cuks-folder))
