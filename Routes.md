@@ -37,7 +37,7 @@ In short:
 - Application route path start directly from the root, while package's route paths are prefixed with its `pkgId`
 - [More on route path](https://github.com/rappopo/cuk-route/wiki/Route-Path)
 
-Route file itself can exist in many form:
+Route file itself can be written in many forms:
 
 - [Raw body content](https://github.com/rappopo/cuk-route/wiki/Route-File#raw-body-content) - the most basic one. Returned string will be assigned as `ctx.body` sent to the browser
   ```js
