@@ -26,7 +26,7 @@ module.exports = function (cuk) {
 }
 ```
 
-But that's too generic and boring. What about to use CUK Route way?
+But that's too generic and boring. What about to use the CUK Route's way?
 
 ## Route Path & Files
 
@@ -46,7 +46,7 @@ Route file itself can exist in many form:
     return '<p>Your content here...</p>'
   }
   ```
-- [View content](https://github.com/rappopo/cuk-route/wiki/Route-File#raw-body-content) - returned string is a CUK View template name and its content is rendered by view engine before sent to the browser
+- [View content](https://github.com/rappopo/cuk-route/wiki/Route-File#raw-body-content) - returned string is a [CUK View](https://github.com/rappopo/cuk-view/wiki) template name and its content will be rendered by view engine before sent to the browser
   ```js
   module.exports = function (cuk) {
     ...
