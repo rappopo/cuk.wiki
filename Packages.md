@@ -41,9 +41,13 @@ The codes usually serve as foundations to create one or more services. The servi
 
 ## `<pkgId>:<name>` pattern
 
-To distinguish what service file belongs to which package, all functions/resources created by services files are named using `<pkgId>:<name>` pattern format. This name pattern is so important in CUK and appear everywhere so I suggest you start to get used to it.
+To distinguish what service file belongs to which package, all functions/resources created by services files are named using `<pkgId>:<name>` pattern format:
+- `pkgId` is the id of a package (incl. your app, that **always** equals to `app`) owning the helper
+- `name` is the name that is constructed automatically from file path using lodash's `_.camelCase` function
 
-Example: CUK Core defines a service called `helper`. At boot, CUK will looks for helper's service files in all `cuks/core/helper` folders and creates a long list of all helpers. You then can call a particular helper with name patterns below to get its services:
+This name pattern is so important in CUK and appear everywhere so I suggest you start to get used to it.
+
+Example: CUK Core defines a service called [`helper`](Core-Package#service-helpers). At boot, CUK will looks for helper's service files in all `cuks/core/helper` folders and creates a long list of all helpers. You then can call a particular helper with name patterns below to get its services:
 
 ```
 helper('core:funcOne')(...)  => defined by `core` package, with service file named `func_one.js`
