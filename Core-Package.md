@@ -87,7 +87,7 @@ module.exports = function (cuk) {
   ...
   const packages = helper('core:pkgs')()                         // calling existing helper from 'core' package
   const agent = helper('app:myFirstHelper')('James Bond', '007') // calling user created app helper
-  console.log(agent)                                             // will yields: Hello James Bond, you're agent number 007
+  console.log(agent)                                             // will print: Hello James Bond, you're agent number 007
   ...
 }
 ```
