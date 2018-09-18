@@ -4,6 +4,7 @@
 - Guides
   - [Application Structure](Application-Structure)
   - [Packages](Packages)
+  - [Core Package](Core-Package)
   - [HTTP Server](HTTP-Server)
   - [Static Resources](Static-Resources)
   - [Routes](Routes)
@@ -21,7 +22,7 @@
   - [Boot Process](Boot-Process)
   - [Hooks](Hooks)
   - [About Helpers](About-Helpers)
-- [CUKS](Packages#cuks)
+- Cuks Services [about](Packages#cuk-folder)
   - [Helpers](Helpers)
   - [Static Resources](Statics)
   - [Task Schedules](Tasks)
