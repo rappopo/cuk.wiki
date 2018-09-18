@@ -26,7 +26,17 @@ module.exports = function (cuk) {
 }
 ```
 
-But it's too generic and boring. What about to use CUK Route way?
+But that's too generic and boring. What about to use CUK Route way?
 
-## Route Files
+## Route Path & Files
+
+In short:
+
+- All your route files should live in `<app-dir>/cuks/route/*`
+- Route path, by default, will be constructed automatically based on path and filenames
+- Application route path start directly from the root, while package's route paths are prefixed with its `pkgId`
+- [More on route path](https://github.com/rappopo/cuk-route/wiki/Route-Path)
+- Route file can exist in many form:
+  - #### Raw content
+
 
