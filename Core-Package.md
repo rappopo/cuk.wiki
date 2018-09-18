@@ -1,12 +1,10 @@
-## What is it?
+## Service Helpers
 
-A helper is a function designed to be easily called throughout packages and application. When CUK boots, it'll look for helper folder on all packages and put those functions it found on CUK object tree.
+A helper is a service function designed to be easily called throughout packages and application. When CUK boots, it'll look for [`cuks/core/helper`](Packages#cuks-folder) folders on all packages (INCLUDING the one in `<app-dir>`) and put those functions it found on CUK object tree.
 
 A function named `helper`, (hence the name), specifically build to manage those helpers is then exposes as library in `cuk.pkg.core.lib` path.
 
-## How to call?
-
-All helpers are named after this format: `<pkgId>:<name>`, where:
+All helpers are named after [`<pkgId>:<name>`]() pattern format., where:
 - `pkgId` is the id of package owning the helper. In CUK, your application **is** actually also a package with id equals **`app`**
 - `name` is the name that is constructed automatically from file path using lodash's `_.camelCase` function
 
