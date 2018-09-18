@@ -1,3 +1,5 @@
+## Boot Process
+
 ## Service Helpers
 
 A helper is a service function designed to be easily called throughout packages and application. When CUK boots, it'll look for [`cuks/core/helper`](Packages#cuks-folder) folders on all packages (INCLUDING the one in `<app-dir>`) and put those functions it found on CUK object tree.
@@ -45,7 +47,7 @@ module.exports = function (cuk) {
   const { helper } = cuk.pkg.core.lib
   ...
   const packages = helper('core:pkgs')()                         // calling existing helper from 'core' package
-  const fn = helper('app:myFirstHelper')('James Bond', '007')    // calling yourself created helper
+  const fn = helper('app:myFirstHelper')('James Bond', '007')    // calling user created app helper
   ...
 }
 ```
