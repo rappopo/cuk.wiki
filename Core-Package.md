@@ -44,7 +44,7 @@ A helper is a service function designed to be easily called throughout packages 
 
 A function named `helper`, (hence the name), specifically build to manage those helpers is then exposes as library in `cuk.pkg.core.lib` path.
 
-All helpers are named after [`<pkgId>:<name>`](Packages#pkgidname-pattern) pattern format.
+All helpers are named after [`<pkgId>:<name>`](Packages#pkgidname-pattern) pattern format, where `pkgId` is the package ID that owns the helper and `name` is constructed automatically from file path with lodash's camelCase function.
 
 ### How to make one?
 
