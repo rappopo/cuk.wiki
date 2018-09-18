@@ -90,5 +90,7 @@ module.exports = function (cuk) {
 }
 ```
 
+### Where is the list of all available helpers in this package?
 
+[Here](Helpers)
 
