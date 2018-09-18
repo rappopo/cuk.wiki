@@ -1,6 +1,16 @@
+CUK Core package is the one that sets the most basic foundation of any CUK apps. It defines and sets the boot process, it provides the most basic functions to build app & packages, and it'll be automatically installed when you try to install any CUK packages to your project.
+
+To force install this package, invoke this command in your `app-dir`:
+
+```
+$ npm install --save @rappopo/cuk
+```
+
+This package also carries a handful of the most excellent, the most useful open source libraries ever created; without them CUK framework wouldn't be exists. These are automatically exposed too, so that application & packages could use them right away too.
+
 ## Exposed Libraries
 
-The following libraries are exposed and ready to use throughout applications & packages:
+The following libraries are exposed and ready to use:
 
 - `path`: instantiated with `require('path')`
 - `util`: instantiated with `require('util')`
