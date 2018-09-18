@@ -27,7 +27,7 @@ CUK HTTP also comes with the ability to automatically minify textual output such
 
 As a service provider, CUK HTTP offers its unique feature that allows you to create and maintain middleware easily. 
 
-Middleware is something that is NOT automatically activated. You need to tell your app where and when it should be used. Middleware should also reusable so you don't have to write the same middleware functions all over the place. That's what CUK HTTP middleware comes handy: all middleware functions have unique names, can be called anywhere in app AND inside a package, and easily extendable.
+Middleware is something that is NOT automatically activated. You need to tell your app where and when it should be used. Middleware should also reusable so you don't have to write the same function all over the place. That's what CUK HTTP middleware comes handy: all middleware functions have unique names, can be called anywhere in app AND inside a package, and easily extendable.
 
 This is how you define a middleware:
 
