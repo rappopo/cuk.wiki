@@ -52,6 +52,7 @@ Helpers need to be put in `<app-dir>/cuks/core/helper`. So please do these steps
 
 - Goto your application directory
 - `$ mkdir -p cuks/core/helper`
+- `$ cd cuks/core/helper`
 - `nano my_first_helper.js`
 - Put this as content:
   ```js
