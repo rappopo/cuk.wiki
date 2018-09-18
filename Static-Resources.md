@@ -30,4 +30,6 @@ http://.../assets/pkg1/image/country.jpg
 http://.../assets/pkg2/doc/manual.pdf
 ``` 
 
+What if you want more folders to share as public folders? [Resource file](https://github.com/rappopo/cuk-static/wiki/Resource-File) is the answer.
+
 For more info about static resources, please [click here](https://github.com/rappopo/cuk-static/wiki)
