@@ -1,6 +1,6 @@
 CUK Core package is the one that sets the most basic foundation of any CUK apps. It defines and sets the boot process, it provides the most basic functions to build app & packages, and it'll be automatically installed when you try to install any CUK packages to your project.
 
-To force install this package, invoke this command in your `app-dir`:
+To force install this package, invoke this command inside your `app-dir`:
 
 ```
 $ npm install --save @rappopo/cuk
