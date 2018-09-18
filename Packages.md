@@ -59,6 +59,38 @@ helper('dev:funcOne')(...)   => defined by `dev` package
 
 `cuks` folder plays a big role in a CUK application. Located in root dir of any CUK package, it is the place where all service files reside and participate on service boot.
 
+Let me gives you an example: you have routines that'll be called multiple times, and you want to protect some of your routes from unauthorised guest. It is immediately clear that the routines need to be written as service helpers while for your route protection HTTP middleware is the right answer.
+
+Base on those facts, these are steps that needs to be done:
+- Goto your `app-dir`
+- `$ mkdir -p cuks/core/helper` because CUK Core (pkgId: `core`) owns Service Helpers
+- `$ nano cuks/core/helper/my_routine.js` to create a helper named `app:myRoutine`
+- Put these as its content:
+  ```js
+  module.exports = function (cuk) {
+    return params => {
+      // write your codes here
+    }
+  }
+  ```
+- Save it and later on you can call it like this: `helper('app:myRoutine')(params)`
+- `$ mkdir -p cuks/http/middleware` because CUK HTTP (pkgId: `http`) owns HTTP Middleware
+- `$ nano cuks/http/middleware/authenticate.js` to create a middleware named `app:authenticate`
+- And put these snippet as its content:
+  ```js
+  module.exports = function (cuk) {
+    return (opts) => {
+      return (ctx, next) => {
+        // your codes here
+        return next()
+      }
+    }
+  }
+  ```
+- Save it and later on you can use it in your route files
+ 
+## Cuks Data Folder
+
 There is also one particular `cuks` folder that behave differently. That is `cuks` folder located in `data-dir`. Its purpose isn't to participate on service boot, rather to make your `data-dir` to look more organized. If a package needs to store resources on `data-dir`, that is the place to do so.
 
 For example, you start to develop a html-to-pdf package. Your package crawls for web contents, convert it as pdf document, now where should you store the end result? Thats where `cuks` in `data-dir` plays its role. You need to put it in: `<data-dir>/cuks/<your-pkgId>`.
