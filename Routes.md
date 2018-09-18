@@ -1,4 +1,4 @@
-When it comes to making a (web)route in KoaJS, your method may vary. There are in fact many outstanding libraries to help you creating routes easily, and I choose the most simplest one (in my opinion): [koa-router](https://github.com/alexmingoia/koa-router). Coupled with [koa-mount](https://github.com/koajs/mount) (which already bundled with CUK HTTP), it would be THE perfect answer of Koa routing problem.
+When it comes to making a (web)route in KoaJS, your method may vary. There are in fact many outstanding libraries to help you creating routes easily, and I choose the most simplest one (in my opinion): [koa-router](https://github.com/alexmingoia/koa-router). Coupled with [koa-mount](https://github.com/koajs/mount) (which already bundled with CUK HTTP), it would become THE perfect answer of Koa routing problem.
 
 Let's start by invoking this command in your `app-dir`:
 
