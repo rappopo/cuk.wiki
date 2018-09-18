@@ -1,4 +1,4 @@
-CUK Core package is the one that sets the most basic foundation of any CUK apps. It defines and sets the boot process, it provides the most basic functions to build app & packages, and it'll be automatically installed when you try to install any CUK packages to your project.
+CUK Core package is the one that sets the basic foundation of any CUK apps. It defines and sets the boot process, it provides basic functions to build app & packages, and it'll be automatically installed when you try to install any CUK packages to your project because all CUK packages depend on this.
 
 To force install this package, invoke this command inside your `app-dir`:
 
@@ -6,7 +6,7 @@ To force install this package, invoke this command inside your `app-dir`:
 $ npm install --save @rappopo/cuk
 ```
 
-This package also carries a handful of the most excellent, the most useful open source libraries ever created; without them CUK framework wouldn't be exists. These are automatically exposed too, so that application & packages could use them right away too.
+This package also carries a handful of the most excellent, the most useful open source libraries ever created; without them CUK framework wouldn't be exists. These are automatically exposed too, so that application & packages could use them right away.
 
 ## Exposed Libraries
 
@@ -60,7 +60,7 @@ Helpers need to be put in `<app-dir>/cuks/core/helper`. So please do these steps
   
   module.exports = function(cuk) {
     return (name, agent) => {
-      console.log(`Hello ${name}, you're agent number ${agent}`)
+      return `Hello ${name}, you're agent number ${agent}`
     }
   }
   ```
@@ -86,7 +86,8 @@ module.exports = function (cuk) {
   const { helper } = cuk.pkg.core.lib
   ...
   const packages = helper('core:pkgs')()                         // calling existing helper from 'core' package
-  const fn = helper('app:myFirstHelper')('James Bond', '007')    // calling user created app helper
+  const agent = helper('app:myFirstHelper')('James Bond', '007') // calling user created app helper
+  console.log(agent)                                             // will yields: Hello James Bond, you're agent number 007
   ...
 }
 ```
