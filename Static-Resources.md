@@ -30,6 +30,22 @@ http://.../assets/pkg1/image/country.jpg
 http://.../assets/pkg2/doc/manual.pdf
 ``` 
 
-What if you want more folders to share as public folders? [Resource file](https://github.com/rappopo/cuk-static/wiki/Resource-File) is the answer.
+What if you want more folders to share as public folders? [Resource file](https://github.com/rappopo/cuk-static/wiki/Resource-File) is the answer:
+
+- Assume you want to share an already existing jquery installation in ./node_modules/jquery/dist
+- Start by creating its resource file in `<app-dir>/cuks/static/resource.json`
+- Put these in it:
+  ```
+  {
+    "/jquery": "./node_modules/jquery/dist"
+  }
+  ```
+- Save it and restart CUK
+
+Now your jquery is accessible through this url:
+
+```
+http://.../assets/jquery/jquery.min.js
+```
 
 For more info about static resources, please [click here](https://github.com/rappopo/cuk-static/wiki)
