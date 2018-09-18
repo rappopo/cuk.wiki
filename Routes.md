@@ -36,7 +36,11 @@ In short:
 - Route path, by default, will be constructed automatically based on path and filenames
 - Application route path start directly from the root, while package's route paths are prefixed with its `pkgId`
 - [More on route path](https://github.com/rappopo/cuk-route/wiki/Route-Path)
-- Route file can exist in many form:
-  - #### Raw content
+
+Route file itself can exist in many form:
+
+- [Raw body content](https://github.com/rappopo/cuk-route/wiki/Route-File#raw-body-content): The most basic one. Returned string will be assigned as `ctx.body` sent to the browser
+- [View content](https://github.com/rappopo/cuk-route/wiki/Route-File#raw-body-content): Returned string is a CUK View template name and its content is rendered by view engine before sent to the browser
+
 
 
