@@ -16,7 +16,7 @@
   - [Loggin](Logging)
   - [Task Scheduler](Task-Scheduler)
   - [More](More)
-- Cuks Services ([about](Packages#cuk-folder))
+- Cuks Services ([about](Packages#cuks-folder))
   - [Helpers](Helpers)
   - [Static Resources](Statics)
   - [Task Schedules](Tasks)
