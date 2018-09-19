@@ -68,14 +68,14 @@ Helpers need to be put in `<app-dir>/cuks/core/helper`. So please do these steps
 
 If you intend to create many helpers, it is advisable to groups those inside folders. CUK'll obey and put those folders into consideration:
 
-```
-/first
-  /deep
-    /fn1.js         => app:firstDeepFn1
-    /fn2.js         => app:firstDeepFn2
-/second
-  /more.js          => app:secondMore
-```
+|File Path|Name|
+|---------|----|
+|/first||
+|&nbsp;&nbsp;&nbsp;&nbsp;/type||
+|&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;/item1.js|app:firstTypeItem1|
+|&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;/item2.js|app:firstTypeItem2|
+|&nbsp;&nbsp;&nbsp;&nbsp;/second||
+|&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;/item.js|app:secondItem|
 
 ### And how to call those helpers?
 
