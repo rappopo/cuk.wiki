@@ -1,4 +1,4 @@
-To provide a HTTP service on CUK app, you need to install CUK HTTP first:
+To provide a HTTP service on CUK app, you need to install [CUK HTTP](https://github.com/rappopo/cuk-http/wiki) first:
 
 ```
 $ npm install --save @rappopo/cuk-http
@@ -6,7 +6,7 @@ $ npm install --save @rappopo/cuk-http
 
 ## A normal KoaJS app
 
-A CUK HTTP app is basically a normal [KoaJS](https://koajs.com/) based app. Nothing more, nothing fancy. CUK only provide you with tools & methods to make your life easier (I certainly hope 🙏).
+A CUK HTTP app is basically a normal [KoaJS](https://koajs.com/) based app. Nothing more, nothing fancy. CUK only provide you with tools & methods to make your life easier.
 
 CUK HTTP comes with many KoaJS modules exposed through `cuk.pkg.http.lib`. You can then use those libraries directly like this:
 
@@ -27,7 +27,7 @@ CUK HTTP also comes with the ability to automatically minify textual output such
 
 As a service provider, CUK HTTP offers its unique feature that allows you to create and maintain middleware easily. 
 
-Middleware is something that is NOT automatically activated. You need to tell your app where and when it should be used. Middleware should also reusable so you don't have to write the same function all over the place. That's what CUK HTTP middleware becomes handy: all middleware functions have unique names, can be called anywhere in app AND inside a package, and easily extendable.
+Middleware is something that is NOT automatically activated. You need to tell your app where and when it should be used. Middleware should also reusable so you don't have to write the same function all over the place. That's what CUK HTTP middleware becomes handy: all middleware functions have unique names, can be called anywhere in app **and** inside packages, and easily extendable.
 
 This is how you define a middleware:
 
