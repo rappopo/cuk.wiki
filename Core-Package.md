@@ -40,7 +40,7 @@ module.exports = function (cuk) {
 
 ## Service Helpers
 
-A helper is a service function designed to be easily called throughout packages and application. When CUK boots, it'll look for [`cuks/core/helper`](Packages#cuks-folder) folders on all packages (INCLUDING the one in `<app-dir>`) and put those functions it found on CUK object tree.
+A helper is a service function designed to be easily called throughout packages and application. When CUK boots, it'll look for [`cuks/core/helper`](Packages#cuks-folder) folders on all packages (**including** the one in `<app-dir>`) and put those functions it found on CUK object tree.
 
 A function named `helper`, (hence the name), specifically build to manage those helpers is then exposes as library in `cuk.pkg.core.lib` path.
 
