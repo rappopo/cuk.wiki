@@ -12,14 +12,14 @@ This package also carries a handful of the most excellent, the most useful open 
 
 The following libraries are exposed and ready to use:
 
-- `path`: instantiated with `require('path')`
-- `util`: instantiated with `require('util')`
-- `_`: instantiated with `require('lodash')`
-- `fs`: instantiated with `require('fs-extra')`
-- `globby`: instantiated with `require('globby')`
-- `moment`: instantiated with `require('moment')`
-- `debug`: instantiated with `require('debug')`
-- `deleteEmpty`: instantiated with `require('delete-empty')`
+- `path`: instantiated with [`require('path')`](https://nodejs.org/api/path.html)
+- `util`: instantiated with [`require('util')`](https://nodejs.org/api/util.html)
+- `_`: instantiated with [`require('lodash')`](https://lodash.com/)
+- `fs`: instantiated with [`require('fs-extra')`](https://github.com/jprichardson/node-fs-extra)
+- `globby`: instantiated with [`require('globby')`](https://github.com/sindresorhus/globby)
+- `moment`: instantiated with [`require('moment')`](https://momentjs.com/)
+- `debug`: instantiated with [`require('debug')`](https://github.com/visionmedia/debug)
+- `deleteEmpty`: instantiated with [`require('delete-empty')`](https://github.com/jonschlinkert/delete-empty)
 - `CukError`: base class for all CUK Error
 
 Usage example:
