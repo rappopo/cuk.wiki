@@ -44,7 +44,7 @@ A helper is a service function designed to be easily called throughout packages 
 
 A function named `helper`, (hence the name), specifically build to manage those helpers is then exposes as library in `cuk.pkg.core.lib` path.
 
-All helpers are named after [`<pkgId>:<name>`](Packages#pkgidname-pattern) pattern format, where `pkgId` is the package ID that owns the helper and `name` is constructed automatically from file path with lodash's camelCase function.
+All helpers are named after [`<pkgId>:<name>`](Packages#pkgidname-pattern) pattern format, where `pkgId` is the package ID that owns the helper and `name` is constructed automatically from file path with [lodash's camelCase](https://lodash.com/docs/4.17.10#camelCase) function.
 
 ### How to make one?
 
@@ -66,7 +66,7 @@ Helpers need to be put in `<app-dir>/cuks/core/helper`. So please do these steps
   ```
 - Save it and after restart, CUK'll automatically assign a name for your helper: `app:myFirstHelper`
 
-If you intend to create many helpers, it is advisable to groups those inside folders. CUK'll obey and put those folders into consideration:
+If you intend to create many helpers, it is advisable to groups those inside folders. CUK will obey and put those folders into consideration:
 
 |File Path|Name|
 |---------|----|
