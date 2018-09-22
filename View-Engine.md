@@ -31,7 +31,7 @@ So now forget about the Nunjucks way for a moment, this is how you're going to d
   <p>Hello {{ name }}! How are you today?</p>
   ```
 - your route file
-  ```javascript
+  ```js
   // <app-dir>/cuks/route/hello_buddy.js
   module.exports = function (cuk) {
     return {
