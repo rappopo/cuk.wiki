@@ -126,5 +126,8 @@ If you think that all those built-in functions above are not enough, you still h
   <p>My recipe for today: {{ appMySuperSecretRecipe }}</p>
   ```
 
-
 ## Components
+
+Components is very similar to Nunjucks's macro: reusable chunk of contents wrapped inside a function. The difference is that components can be written with pure JavaScript and available straight after restart, on **all** templates.
+
+Please [click here](https://github.com/rappopo/cuk-view/wiki/Components) for more
