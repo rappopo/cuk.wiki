@@ -130,4 +130,4 @@ If you think that all those built-in functions above are not enough, you still h
 
 Components is very similar to Nunjucks's macro: reusable chunk of contents wrapped inside a function. The difference is that components can be written with pure JavaScript and available straight after restart, on **all** templates.
 
-Please [click here](https://github.com/rappopo/cuk-view/wiki/Components) for more
+Components is a huge topic, I can't summarize everything in a few paragraphs. Please [click here](https://github.com/rappopo/cuk-view/wiki/Components) for in depth infos.
