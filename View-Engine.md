@@ -109,11 +109,11 @@ CUK View comes also with a few globals & filter functions added:
 |----|----|-----------|-----|
 |`helper`|G|[Service Helpers](Core-Package#service-helpers)|`{% set all = helper('core:pkgs')() %}`|
 |`config`|G|Get package config|`{% set cfg = config('auth') %}`|
-|`_`|G|Lodash functions|`{% set name = _.camelCase('James Bond 007') %}`|
+|`_`|G|Lodash functions|`{% set name = _.camelCase('James Bond') %}`|
 |`ctx`|G|App context|`{{ ctx.request.body\|dump }}`|
 |`split`|F|Split string to array|`{% set days = 'S,M,T,W,T,F'\|split(',') %}`|
 |`push`|F|Push item to array|`{% set days = days\|push('S') %}`|
-|`indexOf`|F|Item index in array|`{{ days\|indexOf('T') }}`|
+|`indexOf`|F|Item index in array|`{{ days\|indexOf('F') }}`|
 
 As you can see above, CUK View is quite reckless & notoriously dangerous! So please use it with cautions!!
 
