@@ -63,47 +63,9 @@ CUK View is Nunjucks with [all its glories](https://mozilla.github.io/nunjucks/t
 <p>Hello world!</p>
 ```
 
-## Custom Globals & Filter
+## Globals & Filter
 
-You're also allowed to have your own variables & functions added as Nunjucks's globals & filter. All you need to do is just writing a tiny wrapper around your code:
-
-#### Filter
-
-- Your filter function:
-  ```js
-  // <app-dir>/cuks/view/filter/my_filter.js
-  module.exports = function (cuk) {
-    return (value, start, len) => {
-      return value.substr(start, len)
-    }
-  }
-  ```
-- Filter name is constructed automatically as camel cased `<pkgId>` and file path
-- Filter call inside your template:
-  ```html
-  <!-- <app-dir>/cuks/view/template/my_tpl.njk
-  {% set fullname = 'James Bond 007' %}
-  <p>My name is {{ fullname|appMyFilter(6, 4) }}</p>
-  ```
-
-#### Globals
-
-- Globals can return either a variable or function
-- Your globals wrapper:
-  ```js
-  // <app-dir>/cuks/view/global/my/super/secret_recipe.js
-  const secret = '...my.super.secret.recipe...'
-  module.exports = function (cuk) {
-    return secret
-  }
-- Globals name is constructed automatically as camel cased `<pkgId>` and file path
-- Globals call inside your template:
-  ```html
-  <!-- <app-dir>/cuks/view/template/recipe.njk
-  <p>My recipe for today: {{ appMySuperSecretRecipe }}</p>
-  ```
-
-CUK View comes also with a few globals & filter functions added:
+CUK View comes with a few useful global & filter functions added:
 
 |Name|G/F|Description|Usage Example|
 |----|----|-----------|-----|
@@ -116,5 +78,53 @@ CUK View comes also with a few globals & filter functions added:
 |`indexOf`|F|Item index in array|`{{ days\|indexOf('F') }}`|
 
 As you can see above, CUK View is quite reckless & notoriously dangerous! So please use it with cautions!!
+
+If you think that all those built-in functions above are not enough, you still have the chance to make your own variables & functions added. All you need to do is just writing a tiny wrapper around your code:
+
+#### Custom Filter
+
+- Name will be constructed automatically as camel cased `<pkgId>` and file path
+- Your filter function:
+  ```js
+  // <app-dir>/cuks/view/filter/my_filter.js
+  module.exports = function (cuk) {
+    return (value, start, len) => {
+      return value.substr(start, len)
+    }
+  }
+  ```
+- Filter call inside your template:
+  ```html
+  <!-- <app-dir>/cuks/view/template/my_tpl.njk
+  {% set fullname = 'James Bond 007' %}
+  <p>My name is {{ fullname|appMyFilter(6, 4) }}</p>
+  ```
+
+#### Custom Globals
+
+- It may return either a variable or a function
+- Name is constructed automatically as camel cased `<pkgId>` and file path
+- Your globals wrapper:
+  ```js
+  // <app-dir>/cuks/view/global/my/super/secret_recipe.js
+  const secret = '...my.super.secret.recipe...'
+  module.exports = function (cuk) {
+    return secret
+  }
+- To take advantage of app context `ctx`, wrap your wrapper with another function with parameter named `ctx`
+  ```js
+  // <app-dir>/cuks/view/global/body.js
+  module.exports = function (cuk) {
+    return ctx => {
+      return ctx.request.body || {}
+    }
+  }
+  ```
+- Globals call inside your template:
+  ```html
+  <!-- <app-dir>/cuks/view/template/recipe.njk
+  <p>My recipe for today: {{ appMySuperSecretRecipe }}</p>
+  ```
+
 
 ## Components
