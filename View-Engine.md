@@ -50,13 +50,78 @@ Couple of things to remember:
 - You should use `.njk` as file extension for your view file. This is the only extension recognized by CUK view
 - No need to put file extention in `ctx.render` method
 - No camel cased name, straight to the file path
-- Use `<pkgId>:<name>` pattern also **inside** your templates (for macro, includes or extends):
+- Use `<pkgId>:<name>` pattern also **inside** your templates
+
+## Template
+
+CUK View is Nunjucks with [all its glories](https://mozilla.github.io/nunjucks/templating.html). Built-in tags & filters are supported out of the box. The only thing to remember is, when you're inside CUK template, to use `<pkgId>:<name>` pattern instead of pointing to template file directly:
+
+```
+<!-- <app-dir>/cuks/view/template/hello.njk -->
+{% extends 'view:/layout' %}
+{% include 'app:/partials/header' %}
+<p>Hello world!</p>
+```
+
+## Custom Globals & Filter
+
+You're also allowed to have your own variables & functions added as Nunjucks's globals & filter. All you need to do is just writing a tiny wrapper around your code:
+
+#### Filter
+
+- Your filter function:
+  ```js
+  // <app-dir>/cuks/view/filter/my_filter.js
+  module.exports = function (cuk) {
+    return (value, start, len) => {
+      return value.substr(start, len)
+    }
+  }
   ```
-  {% extends 'view:/layout' %}
-  {% include 'app:/partials/header' %}
-  <p>Hello world!</p>
+- Filter name is constructed automatically as camel cased `<pkgId>` and file path
+- Filter call inside your template:
+  ```html
+  <!-- <app-dir>/cuks/view/template/my_tpl.njk
+  {% set fullname = 'James Bond 007' %}
+  <p>My name is {{ fullname|appMyFilter(6, 4) }}</p>
   ```
-  
-## Globals & Filter
+
+#### Globals
+
+- Globals can return either a variable or function
+- Your globals wrapper:
+  ```js
+  // <app-dir>/cuks/view/global/my/super/secret_recipe.js
+  const secret = '...my.super.secret.recipe...'
+  module.exports = function (cuk) {
+    return secret
+  }
+- Globals name is constructed automatically as camel cased `<pkgId>` and file path
+- Globals call inside your template:
+  ```html
+  <!-- <app-dir>/cuks/view/template/recipe.njk
+  <p>My recipe for today: {{ appMySuperSecretRecipe }}</p>
+  ```
+
+CUK View comes also with a few globals & filter functions added:
+
+- `helper` - globals, wrapper function around `helper`:
+  ```
+  <p>Installed packages:<p>
+  <pre>{{ helper('core:pkgs')()|dump }}</pre>
+  ```
+- `config` - globals, same as above for `config`:
+  ```
+  <pre>{{ config('auth')|dump }}</pre>
+  ```
+- `_` - globals, so you can use lodash function inside your template:
+  ```
+  <p>My camel cased name: {{ _.camelCase('James Bond 007') }}</p>
+  ```
+- `ctx` - your context variable:
+  ```
+  <p>Request body: {{ ctx.request.body|dump }}</p>
+
+As you can see above, CUK View is reckless & notoriously dangerous! So please use it with cautions!!
 
 ## Components
