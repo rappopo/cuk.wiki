@@ -121,6 +121,7 @@ CUK View comes also with a few globals & filter functions added:
 - `ctx` - your context variable:
   ```
   <p>Request body: {{ ctx.request.body|dump }}</p>
+  ```
 
 As you can see above, CUK View is reckless & notoriously dangerous! So please use it with cautions!!
 
