@@ -105,24 +105,16 @@ You're also allowed to have your own variables & functions added as Nunjucks's g
 
 CUK View comes also with a few globals & filter functions added:
 
-- `helper` - globals, wrapper function around `helper`:
-  ```
-  <p>Installed packages:<p>
-  <pre>{{ helper('core:pkgs')()|dump }}</pre>
-  ```
-- `config` - globals, same as above for `config`:
-  ```
-  <pre>{{ config('auth')|dump }}</pre>
-  ```
-- `_` - globals, so you can use lodash function inside your template:
-  ```
-  <p>My camel cased name: {{ _.camelCase('James Bond 007') }}</p>
-  ```
-- `ctx` - your context variable:
-  ```
-  <p>Request body: {{ ctx.request.body|dump }}</p>
-  ```
+|Name|G/F|Description|Usage Example|
+|----|----|-----------|-----|
+|`helper`|G|[Service Helpers](Core-Package#service-helpers)|`{% set pkg = helper('core:pkgs')({ id: 'auth' }) %}`|
+|`config`|G|Get package config|`{% set authCfg = config('auth') %}`|
+|`_`|G|Lodash functions|`{% set name = _.camelCase('James Bond 007') %}`|
+|`ctx`|G|App context|`{{ ctx.request.body\|dump }}`|
+|`split`|F|Split string to array|`{% set days = 'Sun,Mon,Tue,Wed,Thu,Fri'\|split(',') %}`|
+|`push`|F|Push item to array|`{% set days = days\|push('Sat') %}`|
+|`indexOf`|F|Item index in array|`{{ days\|indexOf('Mon') }}`|
 
-As you can see above, CUK View is reckless & notoriously dangerous! So please use it with cautions!!
+As you can see above, CUK View is quite reckless & notoriously dangerous! So please use it with cautions!!
 
 ## Components
