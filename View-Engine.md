@@ -107,13 +107,13 @@ CUK View comes also with a few globals & filter functions added:
 
 |Name|G/F|Description|Usage Example|
 |----|----|-----------|-----|
-|`helper`|G|[Service Helpers](Core-Package#service-helpers)|`{% set pkg = helper('core:pkgs')({ id: 'auth' }) %}`|
-|`config`|G|Get package config|`{% set authCfg = config('auth') %}`|
+|`helper`|G|[Service Helpers](Core-Package#service-helpers)|`{% set all = helper('core:pkgs')() %}`|
+|`config`|G|Get package config|`{% set cfg = config('auth') %}`|
 |`_`|G|Lodash functions|`{% set name = _.camelCase('James Bond 007') %}`|
 |`ctx`|G|App context|`{{ ctx.request.body\|dump }}`|
-|`split`|F|Split string to array|`{% set days = 'Sun,Mon,Tue,Wed,Thu,Fri'\|split(',') %}`|
-|`push`|F|Push item to array|`{% set days = days\|push('Sat') %}`|
-|`indexOf`|F|Item index in array|`{{ days\|indexOf('Mon') }}`|
+|`split`|F|Split string to array|`{% set days = 'S,M,T,W,T,F'\|split(',') %}`|
+|`push`|F|Push item to array|`{% set days = days\|push('S') %}`|
+|`indexOf`|F|Item index in array|`{{ days\|indexOf('T') }}`|
 
 As you can see above, CUK View is quite reckless & notoriously dangerous! So please use it with cautions!!
 
